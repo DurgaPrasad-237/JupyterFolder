@@ -1,0 +1,60 @@
+🔹 1. Understand the data
+
+Load the dataset (pandas)
+
+Check shape → df.shape
+
+See first rows → df.head()
+
+Columns & data types → df.info()
+
+Summary statistics → df.describe()
+
+🔹 2. Data cleaning
+
+Handle missing values (df.isnull().sum())
+
+Remove duplicates
+
+Fix wrong data types (e.g. object → datetime)
+
+Handle outliers if needed
+
+🔹 3. Univariate analysis (one variable at a time)
+
+For numerical features → histogram, boxplot, mean, median, std
+
+For categorical features → value counts, bar plot
+
+🔹 4. Bivariate / Multivariate analysis
+
+Numerical vs numerical → scatter plot, correlation heatmap
+
+Numerical vs categorical → boxplot, violin plot
+
+Categorical vs categorical → crosstab, grouped bar chart
+
+🔹 5. Feature relationships & distribution
+
+Check correlation matrix (df.corr())
+
+Pairplot (Seaborn sns.pairplot)
+
+Distribution plots (sns.histplot, sns.kdeplot)
+
+🔹 6. Outlier detection
+
+Boxplots
+
+Z-score or IQR method
+
+🔹 7. Feature engineering (optional)
+
+Create new features (ratios, differences, flags)
+
+Encode categorical variables
+
+Normalize/scale if required
+
+👉 In short:
+EDA steps = Data understanding → Cleaning → Univariate → Bivariate → Relationships → Outliers → Feature engineering.
